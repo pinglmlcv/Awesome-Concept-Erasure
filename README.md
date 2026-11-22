@@ -3,7 +3,7 @@
 <img src="figures/banner.png" width="100%" alt="Awesome Concept Erasure and Unlearning in Generative Models">
 
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
-[![Papers](https://img.shields.io/badge/papers-254-2f6db5.svg)](#content)
+[![Papers](https://img.shields.io/badge/papers-255-2f6db5.svg)](#content)
 [![Last Update](https://img.shields.io/badge/last%20update-Oct%202026-2e8b57.svg)](#)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-7b4fb3.svg)](#-contributing)
 
@@ -21,6 +21,7 @@ This project is curated and maintained by [Ping Liu](https://pinglmlcv.github.io
 
 ## News
 
+- [2026.11] 🔥 New: [EBSG](https://arxiv.org/abs/2611.20623) (NeurIPS 2026), a training-free method that splits a harmful concept into sub-concept families with editable text-image exemplar packs, gates when to intervene, localizes each family with cross-attention probes, and redirects only those regions toward paired safe anchors; it also proposes a four-way VLM-based evaluation protocol.
 - [2026.11] 🔥 New: [Whispers in the Noise (ConceptAgent)](https://arxiv.org/abs/2605.18150) (arXiv 2026), a training-free multi-agent attack that awakens erased concepts without gradients or model internals by starting denoising from noisy states built from a permissible surrogate concept, exploiting the shift from text-driven to state-driven generation in later denoising steps.
 - [2026.11] 🔥 New: [ETI](https://doi.org/10.1145/3830454.3832589) (ACM CCS 2026), a vision-guided erasure framework that derives the erasure target from a few visual exemplars by optimizing an embedding whose cross-attention maps align with the annotated regions, then removes it with a closed-form cross-attention edit, reaching 98.73% NSFW erasure success with less than 0.14 FID increase.
 - [2026.11] 🔥 New: [Not All Steps Matter (TASN)](https://arxiv.org/abs/2611.18678) (arXiv 2026), a training-free spectral method that finds concept energy in cross-attention OV circuits follows a category-dependent temporal hierarchy (content fades first, style last) and scales spectral nullification with that energy at each denoising step, lowering attack success rate below uniform nullification while recovering most of its quality loss.
@@ -269,6 +270,7 @@ Our own papers on concept erasure and unlearning. Each one also appears in its c
 
 #### Gated Control
 
+- ![NeurIPS 2026](https://img.shields.io/badge/NeurIPS-2026-7b4fb3?style=flat-square) 🔥 **Example-Based Spatial Guidance for Training-Free Concept Erasure in Diffusion Models** (Younghwan Kil, Giung Nam, Joonhyeong Park, Jinwoo Shin, Juho Lee) · [📄 Paper](https://arxiv.org/abs/2611.20623)
 - ![CVPR 2026 Findings](https://img.shields.io/badge/CVPR%20Findings-2026-1f6feb?style=flat-square) 🔥 **Concept Erasure via Attention Redirection** (Amit Schechter, Rinon Gal, Ofir Kedem, Gal Chechik, Daniel Cohen-Or) · [📄 Paper](https://cvpr.thecvf.com/virtual/2026/poster/40955)
 - ![CVPR 2026](https://img.shields.io/badge/CVPR-2026-1f6feb?style=flat-square) 🔥 **MapRoute: Precise-Concept Erasing Mappers via Semantic Routing** (Sihao Li, Baixi Liang, Shuohong Xia, Yunyun Yang) · [📄 Paper](https://openaccess.thecvf.com/content/CVPR2026/html/Li_MapRoutePrecise-Concept_Erasing_Mappers_via_Semantic_Routing_CVPR_2026_paper.html) · [💻 Code](https://github.com/GG-li/MapRoute)
 - ![CVPR 2026](https://img.shields.io/badge/CVPR-2026-1f6feb?style=flat-square) 🔥 **GenErase: Generalizable and Semantically-Aware Concept Erasure in Diffusion Models** (Korada Sri Vardhana, Soma Biswas) · [📄 Paper](https://openaccess.thecvf.com/content/CVPR2026/html/Vardhana_GenErase_Generalizable_and_Semantically-Aware_Concept_Erasure_in_Diffusion_Models_CVPR_2026_paper.html)
