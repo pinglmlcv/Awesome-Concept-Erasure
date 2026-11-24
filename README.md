@@ -3,7 +3,7 @@
 <img src="figures/banner.png" width="100%" alt="Awesome Concept Erasure and Unlearning in Generative Models">
 
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
-[![Papers](https://img.shields.io/badge/papers-255-2f6db5.svg)](#content)
+[![Papers](https://img.shields.io/badge/papers-256-2f6db5.svg)](#content)
 [![Last Update](https://img.shields.io/badge/last%20update-Oct%202026-2e8b57.svg)](#)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-7b4fb3.svg)](#-contributing)
 
@@ -21,6 +21,7 @@ This project is curated and maintained by [Ping Liu](https://pinglmlcv.github.io
 
 ## News
 
+- [2026.11] 🔥 New: [CeFlune](https://arxiv.org/abs/2611.29288) (arXiv 2026), which borrows fMRI-style functional localization to find the linear modules that respond to a concept (task-state vs. resting-state response trajectories) and fine-tunes only those modules; it also introduces the IVO initial-latent attack and resists IVO and four other reactivation attacks on SD v1.4 and SD3.
 - [2026.11] 🔥 New: [EBSG](https://arxiv.org/abs/2611.20623) (NeurIPS 2026), a training-free method that splits a harmful concept into sub-concept families with editable text-image exemplar packs, gates when to intervene, localizes each family with cross-attention probes, and redirects only those regions toward paired safe anchors; it also proposes a four-way VLM-based evaluation protocol.
 - [2026.11] 🔥 New: [Whispers in the Noise (ConceptAgent)](https://arxiv.org/abs/2605.18150) (arXiv 2026), a training-free multi-agent attack that awakens erased concepts without gradients or model internals by starting denoising from noisy states built from a permissible surrogate concept, exploiting the shift from text-driven to state-driven generation in later denoising steps.
 - [2026.11] 🔥 New: [ETI](https://doi.org/10.1145/3830454.3832589) (ACM CCS 2026), a vision-guided erasure framework that derives the erasure target from a few visual exemplars by optimizing an embedding whose cross-attention maps align with the annotated regions, then removes it with a closed-form cross-attention edit, reaching 98.73% NSFW erasure success with less than 0.14 FID increase.
@@ -189,6 +190,7 @@ Our own papers on concept erasure and unlearning. Each one also appears in its c
 
 #### Topology-Constrained Shrinking
 
+- ![arXiv 2026](https://img.shields.io/badge/arXiv-2026-b31b1b?style=flat-square) 🔥 **Robust Concept Erasure in Text-to-Image Models via Simulating Brain Functional Localization** (Manyi Li, Yufan Liu, Bing Li, Xia Wu, Ziyu Li, Weiming Hu) · [📄 Paper](https://arxiv.org/abs/2611.29288)
 - ![arXiv 2026](https://img.shields.io/badge/arXiv-2026-b31b1b?style=flat-square) 🔥 **TILDE: TILt-based Distributional Erasure for Concept Unlearning** (Naveen George, Naoki Murata, Yuhta Takida, Konda Reddy Mopuri, Yuki Mitsufuji) · [📄 Paper](https://arxiv.org/abs/2607.06432)
 - ![arXiv 2026](https://img.shields.io/badge/arXiv-2026-b31b1b?style=flat-square) 🔥 **Erasing Without Collateral Damage: Precise Concept Removal in Diffusion Models** (Parth Upman, Nishita Jain, Shreyank N Gowda) · [📄 Paper](https://arxiv.org/abs/2607.05274)
 - ![ICLR 2026](https://img.shields.io/badge/ICLR-2026-7b4fb3?style=flat-square) 🔥 **Co-occurring Associated Retained Concepts in Diffusion Unlearning** (Miso Kim, Georu Lee, Yunji Kim, Hoki Kim, Jinseong Park, Woojin Lee) · [📄 Paper](https://arxiv.org/abs/2606.24192)
