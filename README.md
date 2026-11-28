@@ -3,7 +3,7 @@
 <img src="figures/banner.png" width="100%" alt="Awesome Concept Erasure and Unlearning in Generative Models">
 
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
-[![Papers](https://img.shields.io/badge/papers-256-2f6db5.svg)](#content)
+[![Papers](https://img.shields.io/badge/papers-257-2f6db5.svg)](#content)
 [![Last Update](https://img.shields.io/badge/last%20update-Oct%202026-2e8b57.svg)](#)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-7b4fb3.svg)](#-contributing)
 
@@ -21,6 +21,7 @@ This project is curated and maintained by [Ping Liu](https://pinglmlcv.github.io
 
 ## News
 
+- [2026.11] 🔥 New: [SAE-Audit](https://arxiv.org/abs/2611.30117) (arXiv 2026), a white-box audit that encodes the original and erased models with a shared sparse autoencoder, injects a few dozen original-model concept features into the erased model without changing weights or prompts, and shows that erased objects and nudity often return while most styles and copyrighted concepts do not.
 - [2026.11] 🔥 New: [CeFlune](https://arxiv.org/abs/2611.29288) (arXiv 2026), which borrows fMRI-style functional localization to find the linear modules that respond to a concept (task-state vs. resting-state response trajectories) and fine-tunes only those modules; it also introduces the IVO initial-latent attack and resists IVO and four other reactivation attacks on SD v1.4 and SD3.
 - [2026.11] 🔥 New: [EBSG](https://arxiv.org/abs/2611.20623) (NeurIPS 2026), a training-free method that splits a harmful concept into sub-concept families with editable text-image exemplar packs, gates when to intervene, localizes each family with cross-attention probes, and redirects only those regions toward paired safe anchors; it also proposes a four-way VLM-based evaluation protocol.
 - [2026.11] 🔥 New: [Whispers in the Noise (ConceptAgent)](https://arxiv.org/abs/2605.18150) (arXiv 2026), a training-free multi-agent attack that awakens erased concepts without gradients or model internals by starting denoising from noisy states built from a permissible surrogate concept, exploiting the shift from text-driven to state-driven generation in later denoising steps.
@@ -393,6 +394,7 @@ Our own papers on concept erasure and unlearning. Each one also appears in its c
 
 ### Evaluation Studies
 
+- ![arXiv 2026](https://img.shields.io/badge/arXiv-2026-b31b1b?style=flat-square) 🔥 **What Remains After Concept Erasure? Sparse Autoencoder Probes for Auditing Diffusion Models** (Zhuan Shi, Lu Wei, Yuta Nakashima, Noa Garcia, Golnoosh Farnadi) · [📄 Paper](https://arxiv.org/abs/2611.30117)
 - ![arXiv 2026](https://img.shields.io/badge/arXiv-2026-b31b1b?style=flat-square) 🔥 **Beyond Prompt Attacks: Least-Action Auditing of Concept Erasure** (Zhu Yifei) · [📄 Paper](https://arxiv.org/abs/2611.10106)
 - ![NeurIPS 2025](https://img.shields.io/badge/NeurIPS-2025-7b4fb3?style=flat-square) **Prompt-Based Safety Guidance Is Ineffective for Unlearned Text-to-Image Diffusion Models** (Jiwoo Shin, Byeonghu Na, Mina Kang, Wonhyeok Choi, Il-Chul Moon) · [📄 Paper](https://arxiv.org/abs/2511.04834)
 - ![arXiv 2025](https://img.shields.io/badge/arXiv-2025-b31b1b?style=flat-square) **Erased or Dormant? Rethinking Concept Erasure Through Reversibility** ⭐ Ours (Ping Liu, Chi Zhang) · [📄 Paper](https://arxiv.org/abs/2505.16174)
