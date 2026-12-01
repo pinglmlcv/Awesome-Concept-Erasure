@@ -3,7 +3,7 @@
 <img src="figures/banner.png" width="100%" alt="Awesome Concept Erasure and Unlearning in Generative Models">
 
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
-[![Papers](https://img.shields.io/badge/papers-257-2f6db5.svg)](#content)
+[![Papers](https://img.shields.io/badge/papers-258-2f6db5.svg)](#content)
 [![Last Update](https://img.shields.io/badge/last%20update-Oct%202026-2e8b57.svg)](#)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-7b4fb3.svg)](#-contributing)
 
@@ -21,6 +21,7 @@ This project is curated and maintained by [Ping Liu](https://pinglmlcv.github.io
 
 ## News
 
+- [2026.11] 🔥 New: [OPSD-Erase](https://arxiv.org/abs/2611.40694) (arXiv 2026), an on-policy self-distillation method that rolls out the edited model and, on the states it visits, matches its one-step reverse update under the erase prompt to a frozen reference under a safe target prompt, with anchor prompts for preservation, on SD v1.4 and Z-Image.
 - [2026.11] 🔥 New: [SAE-Audit](https://arxiv.org/abs/2611.30117) (arXiv 2026), a white-box audit that encodes the original and erased models with a shared sparse autoencoder, injects a few dozen original-model concept features into the erased model without changing weights or prompts, and shows that erased objects and nudity often return while most styles and copyrighted concepts do not.
 - [2026.11] 🔥 New: [CeFlune](https://arxiv.org/abs/2611.29288) (arXiv 2026), which borrows fMRI-style functional localization to find the linear modules that respond to a concept (task-state vs. resting-state response trajectories) and fine-tunes only those modules; it also introduces the IVO initial-latent attack and resists IVO and four other reactivation attacks on SD v1.4 and SD3.
 - [2026.11] 🔥 New: [EBSG](https://arxiv.org/abs/2611.20623) (NeurIPS 2026), a training-free method that splits a harmful concept into sub-concept families with editable text-image exemplar packs, gates when to intervene, localizes each family with cross-attention probes, and redirects only those regions toward paired safe anchors; it also proposes a four-way VLM-based evaluation protocol.
@@ -156,6 +157,7 @@ Our own papers on concept erasure and unlearning. Each one also appears in its c
 
 #### Anchor Guidance
 
+- ![arXiv 2026](https://img.shields.io/badge/arXiv-2026-b31b1b?style=flat-square) 🔥 **OPSD-Erase: On-Policy Concept Erasure for Text-to-Image Generative Models** (Yunfei Zheng, Dandan Zheng, Laurence T. Yang, Shenghao Liu, Xiaoxuan Fan, Xianjun Deng) · [📄 Paper](https://arxiv.org/abs/2611.40694)
 - ![ECCV 2026](https://img.shields.io/badge/ECCV-2026-1f6feb?style=flat-square) 🔥 **Push-Pull Attentional Anchoring for Diffusion Concept Erasure** (Nattanat Chatthee, Tagon Sompong, Ekapol Chuangsuwanich, Supasorn Suwajanakorn) · [📄 Paper](https://arxiv.org/abs/2610.27719)
 - ![arXiv 2026](https://img.shields.io/badge/arXiv-2026-b31b1b?style=flat-square) 🔥 **VisualErase: Dual-Branch Visual Trajectory Redirection for Robust Concept Erasure in Text-to-Image Diffusion Models** (Qianlong Xiang, Miao Zhang, Kun Wang, Yupeng Hu, Junhui Hou, Liqiang Nie) · [📄 Paper](https://arxiv.org/abs/2610.05000)
 - ![arXiv 2026](https://img.shields.io/badge/arXiv-2026-b31b1b?style=flat-square) 🔥 **AutoAnchor: Stable Diffusion Unlearning Using Cross-Attention as a Manifold Surrogate** (Siyuan Wen, Jiahao Zeng, Ningning Ding) · [📄 Paper](https://arxiv.org/abs/2607.08337)
