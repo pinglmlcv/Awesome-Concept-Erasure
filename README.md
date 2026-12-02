@@ -3,7 +3,7 @@
 <img src="figures/banner.png" width="100%" alt="Awesome Concept Erasure and Unlearning in Generative Models">
 
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
-[![Papers](https://img.shields.io/badge/papers-258-2f6db5.svg)](#content)
+[![Papers](https://img.shields.io/badge/papers-259-2f6db5.svg)](#content)
 [![Last Update](https://img.shields.io/badge/last%20update-Oct%202026-2e8b57.svg)](#)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-7b4fb3.svg)](#-contributing)
 
@@ -21,6 +21,7 @@ This project is curated and maintained by [Ping Liu](https://pinglmlcv.github.io
 
 ## News
 
+- [2026.12] 🔥 New: [RING](https://arxiv.org/abs/2612.00112) (arXiv 2026), which trains a sparse autoencoder on the base model, treats several existing unlearned models as voters, keeps only the rare SAE features that every voter suppresses, and scales them by a negative factor at inference; it erases nudity, objects and styles on SD v1.4, FLUX.1-dev and CogVideoX-5B while staying closer to the base model than its voters.
 - [2026.11] 🔥 New: [OPSD-Erase](https://arxiv.org/abs/2611.40694) (arXiv 2026), an on-policy self-distillation method that rolls out the edited model and, on the states it visits, matches its one-step reverse update under the erase prompt to a frozen reference under a safe target prompt, with anchor prompts for preservation, on SD v1.4 and Z-Image.
 - [2026.11] 🔥 New: [SAE-Audit](https://arxiv.org/abs/2611.30117) (arXiv 2026), a white-box audit that encodes the original and erased models with a shared sparse autoencoder, injects a few dozen original-model concept features into the erased model without changing weights or prompts, and shows that erased objects and nudity often return while most styles and copyrighted concepts do not.
 - [2026.11] 🔥 New: [CeFlune](https://arxiv.org/abs/2611.29288) (arXiv 2026), which borrows fMRI-style functional localization to find the linear modules that respond to a concept (task-state vs. resting-state response trajectories) and fine-tunes only those modules; it also introduces the IVO initial-latent attack and resists IVO and four other reactivation attacks on SD v1.4 and SD3.
@@ -216,6 +217,7 @@ Our own papers on concept erasure and unlearning. Each one also appears in its c
 
 #### Sparse Feature Decomposition
 
+- ![arXiv 2026](https://img.shields.io/badge/arXiv-2026-b31b1b?style=flat-square) 🔥 **One RING to Unlearn Them All: Concept Erasure from the Consensus of Unlearned Models** (Łukasz Lenkiewicz, Wojciech Gromski, Kamil Deja, Bartłomiej Twardowski, Maciej Zięba) · [📄 Paper](https://arxiv.org/abs/2612.00112) · [💻 Code](https://github.com/genwro-ai/ring)
 - ![arXiv 2026](https://img.shields.io/badge/arXiv-2026-b31b1b?style=flat-square) 🔥 **Concept Acupuncturist: An Efficient and Precise Concept Erasure Method for Diffusion Models via Sparse Autoencoders** (Yiran Xiahou, Siliang Qin, Kai Chen, Shengzhi Zhang, Renyang Liu) · [📄 Paper](https://arxiv.org/abs/2610.32059) · [💻 Code](https://github.com/Eran-Xia/ConceptACP)
 - ![arXiv 2026](https://img.shields.io/badge/arXiv-2026-b31b1b?style=flat-square) 🔥 **PEAK: Precise and Persistent Concept Erasure via k-Sparse Autoencoders** (Man Jiang, Ouxiang Li, Weibao Xue, Zhenhua Tang, Yuan Wang, Shuo Wang, Yanbin Hao) · [📄 Paper](https://arxiv.org/abs/2608.10985)
 - ![ECCV 2026](https://img.shields.io/badge/ECCV-2026-1f6feb?style=flat-square) 🔥 **Look But Don't Touch with Sparse Autoencoders for Unlearning in Diffusion Models** (Enrico Cassano, Riccardo Renzulli, Rayyan Ahmed, Marco Grangetto, Stephan Alaniz) · [📄 Paper](https://arxiv.org/abs/2606.31699)
