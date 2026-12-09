@@ -3,7 +3,7 @@
 <img src="figures/banner.png" width="100%" alt="Awesome Concept Erasure and Unlearning in Generative Models">
 
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
-[![Papers](https://img.shields.io/badge/papers-259-2f6db5.svg)](#content)
+[![Papers](https://img.shields.io/badge/papers-260-2f6db5.svg)](#content)
 [![Last Update](https://img.shields.io/badge/last%20update-Oct%202026-2e8b57.svg)](#)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-7b4fb3.svg)](#-contributing)
 
@@ -21,6 +21,7 @@ This project is curated and maintained by [Ping Liu](https://pinglmlcv.github.io
 
 ## News
 
+- [2026.12] 🔥 New: [TRACE](https://arxiv.org/abs/2612.10653) (arXiv 2026), a training-free method for single-stream diffusion transformers that leaves all weights frozen and edits only the text-token activations entering the shared Key and Value projections, along layer-specific contrastive concept directions with a bounded alignment gate, a sampling-step schedule and Top-1 routing for multi-concept erasure, on Z-Image Turbo.
 - [2026.12] 🔥 New: [RING](https://arxiv.org/abs/2612.00112) (arXiv 2026), which trains a sparse autoencoder on the base model, treats several existing unlearned models as voters, keeps only the rare SAE features that every voter suppresses, and scales them by a negative factor at inference; it erases nudity, objects and styles on SD v1.4, FLUX.1-dev and CogVideoX-5B while staying closer to the base model than its voters.
 - [2026.11] 🔥 New: [OPSD-Erase](https://arxiv.org/abs/2611.40694) (arXiv 2026), an on-policy self-distillation method that rolls out the edited model and, on the states it visits, matches its one-step reverse update under the erase prompt to a frozen reference under a safe target prompt, with anchor prompts for preservation, on SD v1.4 and Z-Image.
 - [2026.11] 🔥 New: [SAE-Audit](https://arxiv.org/abs/2611.30117) (arXiv 2026), a white-box audit that encodes the original and erased models with a shared sparse autoencoder, injects a few dozen original-model concept features into the erased model without changing weights or prompts, and shows that erased objects and nudity often return while most styles and copyrighted concepts do not.
@@ -303,6 +304,7 @@ Our own papers on concept erasure and unlearning. Each one also appears in its c
 
 ### Flow Matching and Diffusion Transformers
 
+- ![arXiv 2026](https://img.shields.io/badge/arXiv-2026-b31b1b?style=flat-square) 🔥 **TRACE: Training-Free Activation-Steered Concept Erasure for Single-Stream Diffusion Transformers** (Wancheng Zhang, Juan Wen, Wanli Peng) · [📄 Paper](https://arxiv.org/abs/2612.10653)
 - ![ACM MM 2026](https://img.shields.io/badge/ACM%20MM-2026-2e8b57?style=flat-square) 🔥 **Semantic Steering for Controllable Generation: Tuning-Free Concept Erasure in Multimodal Diffusion Transformers** (Qiao Li, Xiaomeng Fu, Yuanshu Zhao, Qipeng Wang, Jiao Dai, Jizhong Han) · [📄 Paper](https://arxiv.org/abs/2608.12829)
 - ![arXiv 2026](https://img.shields.io/badge/arXiv-2026-b31b1b?style=flat-square) 🔥 **FlowErase-OPD: Multi-Concept Erasure via Anchored On-Policy Distillation in Flow Matching Models** (Yi Sun, Yimin Zhou, Xinhao Zhong, Zhiqi Zhang, Junhao Li, Bin Chen) · [📄 Paper](https://arxiv.org/abs/2608.07620)
 - ![ICML 2026](https://img.shields.io/badge/ICML-2026-7b4fb3?style=flat-square) 🔥 **Concept Removal for Frontier Image Generative Models** (Aditya Kumar, Pierre Joly, Adam Dziedzic, Franziska Boenisch) · [📄 Paper](https://arxiv.org/abs/2606.25548)
