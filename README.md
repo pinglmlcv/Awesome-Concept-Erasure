@@ -3,7 +3,7 @@
 <img src="figures/banner.png" width="100%" alt="Awesome Concept Erasure and Unlearning in Generative Models">
 
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
-[![Papers](https://img.shields.io/badge/papers-260-2f6db5.svg)](#content)
+[![Papers](https://img.shields.io/badge/papers-262-2f6db5.svg)](#content)
 [![Last Update](https://img.shields.io/badge/last%20update-Oct%202026-2e8b57.svg)](#)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-7b4fb3.svg)](#-contributing)
 
@@ -21,6 +21,8 @@ This project is curated and maintained by [Ping Liu](https://pinglmlcv.github.io
 
 ## News
 
+- [2026.12] 🔥 New: [DACE](https://arxiv.org/abs/2612.14849) (arXiv 2026), which selects concept-relevant U-Net modules per concept from gradient attributions standardized against COCO prompts, projects the selected cross-attention key and value weights away from a target subspace built by SVD after removing benign-aligned components, and then refines only high-attribution parameters in those modules with retain and anchor losses, across explicit-content, object and style erasure.
+- [2026.12] 🔥 New: [ScaPre](https://arxiv.org/abs/2601.06162) (ICLR 2026), a training-free closed-form method that edits cross-attention key and value projections for large-scale multi-concept erasure, with a spectral trace regularizer that gates overlapping concept directions, a Bures-distance geometry alignment term that keeps the pretrained weight covariance, and an Informax Decoupler that concentrates updates on concept-relevant channels.
 - [2026.12] 🔥 New: [TRACE](https://arxiv.org/abs/2612.10653) (arXiv 2026), a training-free method for single-stream diffusion transformers that leaves all weights frozen and edits only the text-token activations entering the shared Key and Value projections, along layer-specific contrastive concept directions with a bounded alignment gate, a sampling-step schedule and Top-1 routing for multi-concept erasure, on Z-Image Turbo.
 - [2026.12] 🔥 New: [RING](https://arxiv.org/abs/2612.00112) (arXiv 2026), which trains a sparse autoencoder on the base model, treats several existing unlearned models as voters, keeps only the rare SAE features that every voter suppresses, and scales them by a negative factor at inference; it erases nudity, objects and styles on SD v1.4, FLUX.1-dev and CogVideoX-5B while staying closer to the base model than its voters.
 - [2026.11] 🔥 New: [OPSD-Erase](https://arxiv.org/abs/2611.40694) (arXiv 2026), an on-policy self-distillation method that rolls out the edited model and, on the states it visits, matches its one-step reverse update under the erase prompt to a frozen reference under a safe target prompt, with anchor prompts for preservation, on SD v1.4 and Z-Image.
@@ -107,9 +109,11 @@ Our own papers on concept erasure and unlearning. Each one also appears in its c
 
 #### Parameter Space
 
+- ![arXiv 2026](https://img.shields.io/badge/arXiv-2026-b31b1b?style=flat-square) 🔥 **DACE: Dynamic and Adaptive Concept Erasure for Text-to-Image Diffusion Models** (Renyang Liu, Shenyang Wei, Yongliang Wu, Wenbin Guo, Li Tang, Tingchao Fu, Shuxin Li, Wei Zhou) · [📄 Paper](https://arxiv.org/abs/2612.14849) · [💻 Code](https://github.com/ryliu68/DACE)
 - ![ICML 2026](https://img.shields.io/badge/ICML-2026-7b4fb3?style=flat-square) 🔥 **Orthogonal Concept Erasure for Diffusion Models** (Yuhao Sun, Lingyun Yu, Haoxiang Xu, Fengyuan Miao, Zhuoer Xu, Hongtao Xie) · [📄 Paper](https://arxiv.org/abs/2605.28902)
 - ![CVPR 2026](https://img.shields.io/badge/CVPR-2026-1f6feb?style=flat-square) 🔥 **Erasing Thousands of Concepts: Towards Scalable and Practical Concept Erasure for Text-to-Image Diffusion Models** (Hoigi Seo, Byung Hyun Lee, Jaehyun Cho, Sungjin Lim, Se Young Chun) · [📄 Paper](https://arxiv.org/abs/2604.16481)
 - ![CVPR 2026](https://img.shields.io/badge/CVPR-2026-1f6feb?style=flat-square) 🔥 **Closed-Form Concept Erasure via Double Projections** ⭐ Ours (Chi Zhang, Jingpu Cheng, Zhixian Wang, Ping Liu) · [📄 Paper](https://arxiv.org/abs/2604.10032)
+- ![ICLR 2026](https://img.shields.io/badge/ICLR-2026-7b4fb3?style=flat-square) 🔥 **Forget Many, Forget Right: Scalable and Precise Concept Unlearning in Diffusion Models** (Kaiyuan Deng, Gen Li, Yang Xiao, Bo Hui, Xiaolong Ma) · [📄 Paper](https://arxiv.org/abs/2601.06162) · [💻 Code](https://github.com/kaiyuan02415/scapre)
 - ![ACM CCS 2026](https://img.shields.io/badge/ACM%20CCS-2026-2e8b57?style=flat-square) 🔥 **A Single Glance Is Better Than Words: Vision-Guided Targeted Concept Erasing** (Yuyang Zhang, Yuxiang Sun, Ke Liang, Junlin Li, Kangjie Chen, Run Wang) · [📄 Paper](https://doi.org/10.1145/3830454.3832589)
 - ![NeurIPS 2025](https://img.shields.io/badge/NeurIPS-2025-7b4fb3?style=flat-square) **CURE: Concept Unlearning via Orthogonal Representation Editing in Diffusion Models** (Shristi Das Biswas, Arani Roy, Kaushik Roy) · [📄 Paper](https://arxiv.org/abs/2505.12677)
 - ![arXiv 2024](https://img.shields.io/badge/arXiv-2024-b31b1b?style=flat-square) **RealEra: Semantic-level Concept Erasure via Neighbor-Concept Mining** (Yufan Liu, Jinyang An, Wanqian Zhang, Ming Li, Dayan Wu, Jingzi Gu, Zheng Lin, Weiping Wang) · [📄 Paper](https://arxiv.org/abs/2410.09140)
