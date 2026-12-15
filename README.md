@@ -3,7 +3,7 @@
 <img src="figures/banner.png" width="100%" alt="Awesome Concept Erasure and Unlearning in Generative Models">
 
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
-[![Papers](https://img.shields.io/badge/papers-262-2f6db5.svg)](#content)
+[![Papers](https://img.shields.io/badge/papers-265-2f6db5.svg)](#content)
 [![Last Update](https://img.shields.io/badge/last%20update-Oct%202026-2e8b57.svg)](#)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-7b4fb3.svg)](#-contributing)
 
@@ -21,6 +21,9 @@ This project is curated and maintained by [Ping Liu](https://pinglmlcv.github.io
 
 ## News
 
+- [2026.12] 🔥 New: [ReVARE](https://arxiv.org/abs/2612.18026) (arXiv 2026), which builds on replay-stabilized VAR erasure, separates each scale's logits into a DCT-projected prior inherited from the coarser scale and a newly introduced semantic residual, and routes residual alignment and filtered cross-entropy only to the concept-bearing scales where unsafe and neutral residuals differ most, on Infinity-2B, Infinity-8B and STAR.
+- [2026.12] 🔥 New: [SACE](https://arxiv.org/abs/2606.15819) (arXiv 2026), which argues that a target concept is committed at the first, coarsest scale of a visual autoregressive model and erases it there with an entropy-regularized erasure loss and a preservation loss, on Infinity-8B.
+- [2026.12] 🔥 New: [LoCo](https://arxiv.org/abs/2610.40061) (arXiv 2026), a model-agnostic framework that localizes where and when a concept emerges in next-scale visual autoregressive models across layers, scales and spatial positions, introduces the LoCoBench probe set, and uses the localized positions for concept erasure, personalization and adversarial concept injection.
 - [2026.12] 🔥 New: [DACE](https://arxiv.org/abs/2612.14849) (arXiv 2026), which selects concept-relevant U-Net modules per concept from gradient attributions standardized against COCO prompts, projects the selected cross-attention key and value weights away from a target subspace built by SVD after removing benign-aligned components, and then refines only high-attribution parameters in those modules with retain and anchor losses, across explicit-content, object and style erasure.
 - [2026.12] 🔥 New: [ScaPre](https://arxiv.org/abs/2601.06162) (ICLR 2026), a training-free closed-form method that edits cross-attention key and value projections for large-scale multi-concept erasure, with a spectral trace regularizer that gates overlapping concept directions, a Bures-distance geometry alignment term that keeps the pretrained weight covariance, and an Informax Decoupler that concentrates updates on concept-relevant channels.
 - [2026.12] 🔥 New: [TRACE](https://arxiv.org/abs/2612.10653) (arXiv 2026), a training-free method for single-stream diffusion transformers that leaves all weights frozen and edits only the text-token activations entering the shared Key and Value projections, along layer-specific contrastive concept directions with a bounded alignment gate, a sampling-step schedule and Top-1 routing for multi-concept erasure, on Z-Image Turbo.
@@ -325,9 +328,11 @@ Our own papers on concept erasure and unlearning. Each one also appears in its c
 
 ### Autoregressive Image Generators
 
+- ![arXiv 2026](https://img.shields.io/badge/arXiv-2026-b31b1b?style=flat-square) 🔥 **ReVARE: Scale-Routed Concept Erasure via Residual Alignment in Visual Autoregressive Models** (Hongbo Xu, Xiaoyan Gu, Rong Yin, Jiang Zhou, Wu Liu) · [📄 Paper](https://arxiv.org/abs/2612.18026) · [💻 Code](https://github.com/TinyXubert/ReVARE)
 - ![ICML 2026](https://img.shields.io/badge/ICML-2026-7b4fb3?style=flat-square) 🔥 **ScaleErasure: Inference-Time Minimal Intervention for Precise Concept Erasure in Next-Scale Autoregressive Image Generation** (Cong Wang, Haiyu Wu, Zhiwei Jiang, Zifeng Cheng, Fei Shen, Yafeng Yin, Qing Gu) · [📄 Paper](https://arxiv.org/abs/2606.29282)
 - ![ECCV 2026](https://img.shields.io/badge/ECCV-2026-1f6feb?style=flat-square) 🔥 **Obliviate: Erasing Concepts from Autoregressive Image Generation Models** (Hossein Shakibania, Jonas Henry Grebe, Tobias Braun, Ege Aktemur, Saleh Aslani, Mehmet Görkem Yiğit, Marcus Rohrbach) · [📄 Paper](https://arxiv.org/abs/2606.28643)
 - ![ICML 2026](https://img.shields.io/badge/ICML-2026-7b4fb3?style=flat-square) 🔥 **Safe Autoregressive Image Generation with Iterative Self-Improving Codebooks** (Yunqi Xue, Zhijiang Li, Philip Torr, Jindong Gu) · [📄 Paper](https://arxiv.org/abs/2606.27147)
+- ![arXiv 2026](https://img.shields.io/badge/arXiv-2026-b31b1b?style=flat-square) 🔥 **SACE: Concept Erasure at the Semantic Singularity in Visual Autoregressive Models** (Siya Yang, Nanxiang Jiang, Zhaoxin Fan, Yunfeng Diao) · [📄 Paper](https://arxiv.org/abs/2606.15819) · [💻 Code](https://github.com/limerenceysy/SACE)
 - ![ICLR 2026](https://img.shields.io/badge/ICLR-2026-7b4fb3?style=flat-square) 🔥 **Closing the Safety Gap: Surgical Concept Erasure in Visual Autoregressive Models** (Xinhao Zhong, Yimin Zhou, Zhiqi Zhang, Junhao Li, Yi Sun, Bin Chen, Shu-Tao Xia, Xuan Wang, Ke Xu) · [📄 Paper](https://arxiv.org/abs/2509.22400)
 - ![arXiv 2025](https://img.shields.io/badge/arXiv-2025-b31b1b?style=flat-square) **VCE: Safe Autoregressive Image Generation via Visual Contrast Exploitation** (Feng Han, Chao Gong, Zhipeng Wei, Jingjing Chen, Yu-Gang Jiang) · [📄 Paper](https://arxiv.org/abs/2509.16986)
 - ![arXiv 2025](https://img.shields.io/badge/arXiv-2025-b31b1b?style=flat-square) **EAR: Erasing Concepts from Unified Autoregressive Models** (Haipeng Fan, Shiyuan Zhang, Baohunesitu, Zihang Guo, Huaiwen Zhang) · [📄 Paper](https://arxiv.org/abs/2506.20151)
@@ -461,6 +466,7 @@ Our own papers on concept erasure and unlearning. Each one also appears in its c
 
 ## Concept Localization and Interpretability
 
+- ![arXiv 2026](https://img.shields.io/badge/arXiv-2026-b31b1b?style=flat-square) 🔥 **Localizing Concepts in Visual Autoregressive Models** (Nanxiang Jiang, Yang Liu, Yuanhao Wang, Min Xu) · [📄 Paper](https://arxiv.org/abs/2610.40061)
 - ![arXiv 2026](https://img.shields.io/badge/arXiv-2026-b31b1b?style=flat-square) 🔥 **Cascaded Sparse Autoencoders Learn Multi-Level Visual Concepts in Multimodal LLMs** (Yusong Zhao, Hengyi Wang, Tanuja Ganu, Akshay Nambi, Hao Wang) · [📄 Paper](https://arxiv.org/abs/2606.16193)
 - ![CVPR 2026](https://img.shields.io/badge/CVPR-2026-1f6feb?style=flat-square) 🔥 **Interpretable and Steerable Concept Bottleneck Sparse Autoencoders** (Akshay Kulkarni, Tsui-Wei Weng, Vivek Narayanaswamy, Shusen Liu, Wesam A. Sakla, Kowshik Thopalli) · [📄 Paper](https://arxiv.org/abs/2512.10805)
 - ![arXiv 2025](https://img.shields.io/badge/arXiv-2025-b31b1b?style=flat-square) **Temporal Concept Dynamics in Diffusion Models via Prompt-Conditioned Interventions** (Ada Gorgun, Fawaz Sammani, Nikos Deligiannis, Bernt Schiele, Jonas Fischer) · [📄 Paper](https://arxiv.org/abs/2512.08486)
