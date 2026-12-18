@@ -3,7 +3,7 @@
 <img src="figures/banner.png" width="100%" alt="Awesome Concept Erasure and Unlearning in Generative Models">
 
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
-[![Papers](https://img.shields.io/badge/papers-265-2f6db5.svg)](#content)
+[![Papers](https://img.shields.io/badge/papers-266-2f6db5.svg)](#content)
 [![Last Update](https://img.shields.io/badge/last%20update-Oct%202026-2e8b57.svg)](#)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-7b4fb3.svg)](#-contributing)
 
@@ -21,6 +21,7 @@ This project is curated and maintained by [Ping Liu](https://pinglmlcv.github.io
 
 ## News
 
+- [2026.12] 🔥 New: [AC-OPD](https://arxiv.org/abs/2612.28284) (arXiv 2026), which first shows that on-policy distillation from existing erased teachers (CA, ESD, EraseAnything, EraseFlow) improves their erasure and retention, then removes the teacher by matching the student's target-conditioned transitions to the frozen original model's anchor-conditioned transitions at student-visited states within an early generation window, with LoRA on early single-stream blocks of FLUX.1-dev.
 - [2026.12] 🔥 New: [ReVARE](https://arxiv.org/abs/2612.18026) (arXiv 2026), which builds on replay-stabilized VAR erasure, separates each scale's logits into a DCT-projected prior inherited from the coarser scale and a newly introduced semantic residual, and routes residual alignment and filtered cross-entropy only to the concept-bearing scales where unsafe and neutral residuals differ most, on Infinity-2B, Infinity-8B and STAR.
 - [2026.12] 🔥 New: [SACE](https://arxiv.org/abs/2606.15819) (arXiv 2026), which argues that a target concept is committed at the first, coarsest scale of a visual autoregressive model and erases it there with an entropy-regularized erasure loss and a preservation loss, on Infinity-8B.
 - [2026.12] 🔥 New: [LoCo](https://arxiv.org/abs/2610.40061) (arXiv 2026), a model-agnostic framework that localizes where and when a concept emerges in next-scale visual autoregressive models across layers, scales and spatial positions, introduces the LoCoBench probe set, and uses the localized positions for concept erasure, personalization and adversarial concept injection.
@@ -311,6 +312,7 @@ Our own papers on concept erasure and unlearning. Each one also appears in its c
 
 ### Flow Matching and Diffusion Transformers
 
+- ![arXiv 2026](https://img.shields.io/badge/arXiv-2026-b31b1b?style=flat-square) 🔥 **Anchor-Conditioned On-Policy Distillation for Concept Erasure in Text-to-Image Generative Models** (Uichan Lee, Sangheum Hwang) · [📄 Paper](https://arxiv.org/abs/2612.28284) · [💻 Code](https://github.com/Coffeeloveman/AC-OPD)
 - ![arXiv 2026](https://img.shields.io/badge/arXiv-2026-b31b1b?style=flat-square) 🔥 **TRACE: Training-Free Activation-Steered Concept Erasure for Single-Stream Diffusion Transformers** (Wancheng Zhang, Juan Wen, Wanli Peng) · [📄 Paper](https://arxiv.org/abs/2612.10653)
 - ![ACM MM 2026](https://img.shields.io/badge/ACM%20MM-2026-2e8b57?style=flat-square) 🔥 **Semantic Steering for Controllable Generation: Tuning-Free Concept Erasure in Multimodal Diffusion Transformers** (Qiao Li, Xiaomeng Fu, Yuanshu Zhao, Qipeng Wang, Jiao Dai, Jizhong Han) · [📄 Paper](https://arxiv.org/abs/2608.12829)
 - ![arXiv 2026](https://img.shields.io/badge/arXiv-2026-b31b1b?style=flat-square) 🔥 **FlowErase-OPD: Multi-Concept Erasure via Anchored On-Policy Distillation in Flow Matching Models** (Yi Sun, Yimin Zhou, Xinhao Zhong, Zhiqi Zhang, Junhao Li, Bin Chen) · [📄 Paper](https://arxiv.org/abs/2608.07620)
