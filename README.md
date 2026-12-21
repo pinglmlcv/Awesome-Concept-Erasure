@@ -3,7 +3,7 @@
 <img src="figures/banner.png" width="100%" alt="Awesome Concept Erasure and Unlearning in Generative Models">
 
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
-[![Papers](https://img.shields.io/badge/papers-266-2f6db5.svg)](#content)
+[![Papers](https://img.shields.io/badge/papers-270-2f6db5.svg)](#content)
 [![Last Update](https://img.shields.io/badge/last%20update-Oct%202026-2e8b57.svg)](#)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-7b4fb3.svg)](#-contributing)
 
@@ -21,6 +21,10 @@ This project is curated and maintained by [Ping Liu](https://pinglmlcv.github.io
 
 ## News
 
+- [2026.12] 🔥 New: [GRASP](https://arxiv.org/abs/2612.30560) (arXiv 2026), which proves that the editable subspace alone fixes how much target energy a closed-form edit can reach and how much retain energy it exposes, then picks that subspace by a generalized Rayleigh quotient of target to retain energy (retain whitening followed by target PCA) and solves the cross-attention key and value update in closed form, on Stable Diffusion v1.4 and FLUX.1-schnell.
+- [2026.12] 🔥 New: [PARSE](https://arxiv.org/abs/2607.23492) (arXiv 2026), a training-free method that discovers target-inducing and nearby retain concepts from the model vocabulary, projects target directions out of the cross-attention values while leaving retain directions intact, and adaptively expands the erased subspace with re-emergence triggers found by textual inversion.
+- [2026.12] 🔥 New: [Contrastive Eigenbases for Artist Style Protection](https://arxiv.org/abs/2602.08059) (arXiv 2026), a training-free, inference-time method that estimates an artist-style subspace from contrastive triplets and suppresses the self-attention key and value features along it, removing the style without naming a replacement style.
+- [2026.12] 🔥 New: [SELECT](https://arxiv.org/abs/2510.16342) (arXiv 2025), an anchor selection framework that replaces fixed anchors with LLM-generated sibling exclusive counterfactual concepts, ranks them by contextual activation and semantic coherence, and keeps nearby siblings as a boundary retain set for the downstream erasure method.
 - [2026.12] 🔥 New: [AC-OPD](https://arxiv.org/abs/2612.28284) (arXiv 2026), which first shows that on-policy distillation from existing erased teachers (CA, ESD, EraseAnything, EraseFlow) improves their erasure and retention, then removes the teacher by matching the student's target-conditioned transitions to the frozen original model's anchor-conditioned transitions at student-visited states within an early generation window, with LoRA on early single-stream blocks of FLUX.1-dev.
 - [2026.12] 🔥 New: [ReVARE](https://arxiv.org/abs/2612.18026) (arXiv 2026), which builds on replay-stabilized VAR erasure, separates each scale's logits into a DCT-projected prior inherited from the coarser scale and a newly introduced semantic residual, and routes residual alignment and filtered cross-entropy only to the concept-bearing scales where unsafe and neutral residuals differ most, on Infinity-2B, Infinity-8B and STAR.
 - [2026.12] 🔥 New: [SACE](https://arxiv.org/abs/2606.15819) (arXiv 2026), which argues that a target concept is committed at the first, coarsest scale of a visual autoregressive model and erases it there with an entropy-regularized erasure loss and a preservation loss, on Infinity-8B.
@@ -113,6 +117,7 @@ Our own papers on concept erasure and unlearning. Each one also appears in its c
 
 #### Parameter Space
 
+- ![arXiv 2026](https://img.shields.io/badge/arXiv-2026-b31b1b?style=flat-square) 🔥 **GRASP: Target-Aware Nullspace Selection via Generalized Rayleigh Quotients for Concept Erasure** (Thanh-Hai Nguyen, Thinh-Phuc Nguyen, Trung-Nghia Le, Hieu Le) · [📄 Paper](https://arxiv.org/abs/2612.30560)
 - ![arXiv 2026](https://img.shields.io/badge/arXiv-2026-b31b1b?style=flat-square) 🔥 **DACE: Dynamic and Adaptive Concept Erasure for Text-to-Image Diffusion Models** (Renyang Liu, Shenyang Wei, Yongliang Wu, Wenbin Guo, Li Tang, Tingchao Fu, Shuxin Li, Wei Zhou) · [📄 Paper](https://arxiv.org/abs/2612.14849) · [💻 Code](https://github.com/ryliu68/DACE)
 - ![ICML 2026](https://img.shields.io/badge/ICML-2026-7b4fb3?style=flat-square) 🔥 **Orthogonal Concept Erasure for Diffusion Models** (Yuhao Sun, Lingyun Yu, Haoxiang Xu, Fengyuan Miao, Zhuoer Xu, Hongtao Xie) · [📄 Paper](https://arxiv.org/abs/2605.28902)
 - ![CVPR 2026](https://img.shields.io/badge/CVPR-2026-1f6feb?style=flat-square) 🔥 **Erasing Thousands of Concepts: Towards Scalable and Practical Concept Erasure for Text-to-Image Diffusion Models** (Hoigi Seo, Byung Hyun Lee, Jaehyun Cho, Sungjin Lim, Se Young Chun) · [📄 Paper](https://arxiv.org/abs/2604.16481)
@@ -127,10 +132,12 @@ Our own papers on concept erasure and unlearning. Each one also appears in its c
 
 #### Feature Space
 
+- ![arXiv 2026](https://img.shields.io/badge/arXiv-2026-b31b1b?style=flat-square) 🔥 **To Erase, or Not to Erase: Robust Training-Free Concept Erasure with Preservation aware Adaptive Ranked Subspace Expansion** (Shaswati Saha, Rajasekhar Anguluri, Manas Gaur) · [📄 Paper](https://arxiv.org/abs/2607.23492)
 - ![arXiv 2026](https://img.shields.io/badge/arXiv-2026-b31b1b?style=flat-square) 🔥 **Uni-AdaVD: Universal Concept Erasure for Visual Generation via Orthogonal Value Decomposition** (Qifan Zhou, Yuan Wang, Yanbin Hao, Xiang Wang, Kuien Liu, Richang Hong, Meng Wang) · [📄 Paper](https://arxiv.org/abs/2607.14521)
 - ![ICML 2026 Workshop](https://img.shields.io/badge/ICML%20Workshop-2026-6a737d?style=flat-square) 🔥 **Concept Unlearning via Cross-Attention Activation Projection for Diffusion Models** (Saemi Moon, Suhyeon Jun, Seoyeon Lee, Dongwoo Kim) · [📄 Paper](https://arxiv.org/abs/2605.25765)
 - ![arXiv 2026](https://img.shields.io/badge/arXiv-2026-b31b1b?style=flat-square) 🔥 **OrthoEraser: Coupled-Neuron Orthogonal Projection for Concept Erasure** (Chuancheng Shi, Wenhua Wu, Fei Shen, Xiaogang Zhu, Kun Hu, Zhiyong Wang) · [📄 Paper](https://arxiv.org/abs/2603.11493)
 - ![ICLR 2026](https://img.shields.io/badge/ICLR-2026-7b4fb3?style=flat-square) 🔥 **Localized Concept Erasure in Text-to-Image Diffusion Models via High-Level Representation Misdirection** (Uichan Lee, Jeonghyeon Kim, Sangheum Hwang) · [📄 Paper](https://arxiv.org/abs/2602.19631)
+- ![arXiv 2026](https://img.shields.io/badge/arXiv-2026-b31b1b?style=flat-square) 🔥 **From Concept Erasure to Style Purification: Contrastive Eigenbases for Artist Style Protection** (Tong Zhang, Ru Zhang, Jianyi Liu) · [📄 Paper](https://arxiv.org/abs/2602.08059)
 - ![NeurIPS 2025](https://img.shields.io/badge/NeurIPS-2025-7b4fb3?style=flat-square) **Semantic Surgery: Zero-Shot Concept Erasure in Diffusion Models** (Lexiang Xiong, Chengyu Liu, Jingwen Ye, Yan Liu, Yuecong Xu) · [📄 Paper](https://arxiv.org/abs/2510.22851) · [💻 Code](https://github.com/Lexiang-Xiong/Semantic-Surgery)
 - ![arXiv 2025](https://img.shields.io/badge/arXiv-2025-b31b1b?style=flat-square) **The Linear Geometry of Interpretable Tokens: Jailbreaking Attacks and Defenses for Unlearned Diffusion Models** (Siyi Chen, Yimeng Zhang, Sijia Liu, Qing Qu) · [📄 Paper](https://arxiv.org/abs/2504.21307)
 - ![arXiv 2025](https://img.shields.io/badge/arXiv-2025-b31b1b?style=flat-square) **Safe and Reliable Diffusion Models via Subspace Projection** (Huiqiang Chen, Tianqing Zhu, Linlin Wang, Xin Yu, Longxiang Gao, Wanlei Zhou) · [📄 Paper](https://arxiv.org/abs/2503.16835)
@@ -174,6 +181,7 @@ Our own papers on concept erasure and unlearning. Each one also appears in its c
 - ![ICLR 2026](https://img.shields.io/badge/ICLR-2026-7b4fb3?style=flat-square) 🔥 **SDErasure: Concept-Specific Trajectory Shifting for Concept Erasure via Adaptive Diffusion Classifier** (Fengyuan Miao, Shancheng Fang, Lingyun Yu, Yadong Qu, Yuhao Sun, Xiaorui Wang, Hongtao Xie) · [📄 Paper](https://openreview.net/forum?id=EWM9JQ6gX7)
 - ![arXiv 2025](https://img.shields.io/badge/arXiv-2025-b31b1b?style=flat-square) **Bi-Erasing: A Bidirectional Framework for Concept Removal in Diffusion Models** (Hao Chen, Yiwei Wang, Songze Li) · [📄 Paper](https://arxiv.org/abs/2512.13039)
 - ![NeurIPS 2025](https://img.shields.io/badge/NeurIPS-2025-7b4fb3?style=flat-square) **EraseFlow: Learning Concept Erasure Policies via GFlowNet-Driven Alignment** (Abhiram Kusumba, Maitreya Patel, Kyle Min, Changhoon Kim, Chitta Baral, Yezhou Yang) · [📄 Paper](https://arxiv.org/abs/2511.00804)
+- ![arXiv 2025](https://img.shields.io/badge/arXiv-2025-b31b1b?style=flat-square) **SELECT: Semantic Erasure Boundary Construction with Sibling Exclusive Counterfactuals** (Tong Zhang, Ru Zhang, Jianyi Liu, Zhen Yang) · [📄 Paper](https://arxiv.org/abs/2510.16342)
 - ![CVPR 2025](https://img.shields.io/badge/CVPR-2025-1f6feb?style=flat-square) **STEREO: A Two-Stage Framework for Adversarially Robust Concept Erasing from Text-to-Image Diffusion Models** (Koushik Srivatsan, Fahad Shamshad, Muzammal Naseer, Karthik Nandakumar) · [📄 Paper](https://arxiv.org/abs/2408.16807) · [💻 Code](https://github.com/koushiksrivats/robust-concept-erasing)
 - ![AAAI 2025](https://img.shields.io/badge/AAAI-2025-2e8b57?style=flat-square) **Unlearning Concepts in Diffusion Model via Concept Domain Correction and Concept Preserving Gradient** (Yongliang Wu, Shiji Zhou, Mingzhuo Yang, Lianzhe Wang, Heng Chang, Wenbo Zhu, Xinting Hu, Xiao Zhou, Xu Yang) · [📄 Paper](https://arxiv.org/abs/2405.15304)
 - ![arXiv 2024](https://img.shields.io/badge/arXiv-2024-b31b1b?style=flat-square) **AdvAnchor: Enhancing Diffusion Model Unlearning with Adversarial Anchors** (Mengnan Zhao, Lihe Zhang, Xingyi Yang, Tianhang Zheng, Baocai Yin) · [📄 Paper](https://arxiv.org/abs/2501.00054)
