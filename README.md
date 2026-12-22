@@ -3,7 +3,7 @@
 <img src="figures/banner.png" width="100%" alt="Awesome Concept Erasure and Unlearning in Generative Models">
 
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
-[![Papers](https://img.shields.io/badge/papers-270-2f6db5.svg)](#content)
+[![Papers](https://img.shields.io/badge/papers-271-2f6db5.svg)](#content)
 [![Last Update](https://img.shields.io/badge/last%20update-Oct%202026-2e8b57.svg)](#)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-7b4fb3.svg)](#-contributing)
 
@@ -21,6 +21,7 @@ This project is curated and maintained by [Ping Liu](https://pinglmlcv.github.io
 
 ## News
 
+- [2026.12] 🔥 New: [LCCE](https://arxiv.org/abs/2612.33333) (arXiv 2026), a closed-form continuous erasure method that casts sequential requests as Lyapunov-constrained online control: a virtual queue accumulates preservation-budget violations and raises the preservation weight of later edits, a cumulative preservation bank keeps the semantic neighborhoods of all past targets, and a historical retention loss keeps earlier erased responses fixed, about 8 seconds per concept over 100 sequential artist erasures on Stable Diffusion v1.4.
 - [2026.12] 🔥 New: [GRASP](https://arxiv.org/abs/2612.30560) (arXiv 2026), which proves that the editable subspace alone fixes how much target energy a closed-form edit can reach and how much retain energy it exposes, then picks that subspace by a generalized Rayleigh quotient of target to retain energy (retain whitening followed by target PCA) and solves the cross-attention key and value update in closed form, on Stable Diffusion v1.4 and FLUX.1-schnell.
 - [2026.12] 🔥 New: [PARSE](https://arxiv.org/abs/2607.23492) (arXiv 2026), a training-free method that discovers target-inducing and nearby retain concepts from the model vocabulary, projects target directions out of the cross-attention values while leaving retain directions intact, and adaptively expands the erased subspace with re-emergence triggers found by textual inversion.
 - [2026.12] 🔥 New: [Contrastive Eigenbases for Artist Style Protection](https://arxiv.org/abs/2602.08059) (arXiv 2026), a training-free, inference-time method that estimates an artist-style subspace from contrastive triplets and suppresses the self-attention key and value features along it, removing the style without naming a replacement style.
@@ -373,6 +374,7 @@ Our own papers on concept erasure and unlearning. Each one also appears in its c
 
 ## Continual and Compositional Erasure
 
+- ![arXiv 2026](https://img.shields.io/badge/arXiv-2026-b31b1b?style=flat-square) 🔥 **Towards Bounded Continuous Concept Erasure in Text-to-Image Diffusion Models** (Tengyue Wang, Hongji Li, Tingxu Han, Lijie Hu) · [📄 Paper](https://arxiv.org/abs/2612.33333) · [💻 Code](https://github.com/Lifelong-journey/LCCE)
 - ![BMVC 2026](https://img.shields.io/badge/BMVC-2026-1f6feb?style=flat-square) 🔥 **Compositional Concept Erasure in Text-to-Image Diffusion Models via Hierarchically Grounded Semantic Surgery** (Chen Dai, Ganyu Zou, Nathan Self, Kevin Piper, Ramachandra Rao Seethiraju, Karthik Shyamsunder, Chang-Tien Lu, Naren Ramakrishnan) · [📄 Paper](https://arxiv.org/abs/2610.07337)
 - ![arXiv 2026](https://img.shields.io/badge/arXiv-2026-b31b1b?style=flat-square) 🔥 **Continual Concept Erasure in Diffusion Models by Suppressing Cross-Edit Interference** (Yongliang Wu, Haori Lu, Jinqi Luo, Wei Cao, Xingyu Zhu, Yaoyao Liu) · [📄 Paper](https://arxiv.org/abs/2610.01989)
 - ![arXiv 2026](https://img.shields.io/badge/arXiv-2026-b31b1b?style=flat-square) 🔥 **MOSAIC: Compositional Multi-Concept Erasure via Vector Field Blending** (Junseok Ko, Jungwoo Kim, Jong-Seok Lee) · [📄 Paper](https://arxiv.org/abs/2605.25574)
